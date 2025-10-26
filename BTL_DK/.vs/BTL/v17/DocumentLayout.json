@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Webnc\\BTL\\BT\\BTL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\views\\chuxe\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\views\\chuxe\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\controllers\\chuxecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\controllers\\chuxecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\models\\dbresponsitories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\models\\dbresponsitories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\models\\iresponsitories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\models\\iresponsitories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\views\\chuxe\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\views\\chuxe\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\wwwroot\\css\\dinhdang\\chuxe.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\wwwroot\\css\\dinhdang\\chuxe.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|f:\\webnc\\btl\\bt\\btl\\btl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2B56709-2BF1-4E13-95B5-FDA0A0EEE8A4}|BTL\\BTL.csproj|solutionrelative:btl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChuxeController.cs",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Controllers\\ChuxeController.cs",
+              "RelativeDocumentMoniker": "BTL\\Controllers\\ChuxeController.cs",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Controllers\\ChuxeController.cs",
+              "RelativeToolTip": "BTL\\Controllers\\ChuxeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T07:29:45.788Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "BTL\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "BTL\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:26:20.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "BTL\\Controllers\\AdminController.cs",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "BTL\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:26:14.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "BTL\\Controllers\\BaseController.cs",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "BTL\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:10:14.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "BTL\\Controllers\\MemberController.cs",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "BTL\\Controllers\\MemberController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:05:25.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IResponsitories.cs",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Models\\IResponsitories.cs",
+              "RelativeDocumentMoniker": "BTL\\Models\\IResponsitories.cs",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Models\\IResponsitories.cs",
+              "RelativeToolTip": "BTL\\Models\\IResponsitories.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:14:23.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Chuxe.css",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\wwwroot\\css\\dinhdang\\Chuxe.css",
+              "RelativeDocumentMoniker": "BTL\\wwwroot\\css\\dinhdang\\Chuxe.css",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\wwwroot\\css\\dinhdang\\Chuxe.css",
+              "RelativeToolTip": "BTL\\wwwroot\\css\\dinhdang\\Chuxe.css",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-26T14:49:00.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Views\\Chuxe\\Index.cshtml",
+              "RelativeDocumentMoniker": "BTL\\Views\\Chuxe\\Index.cshtml",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Views\\Chuxe\\Index.cshtml",
+              "RelativeToolTip": "BTL\\Views\\Chuxe\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAswEoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T14:37:04.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbResponsitories.cs",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Models\\DbResponsitories.cs",
+              "RelativeDocumentMoniker": "BTL\\Models\\DbResponsitories.cs",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Models\\DbResponsitories.cs",
+              "RelativeToolTip": "BTL\\Models\\DbResponsitories.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAcwCgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:44:39.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Program.cs",
+              "RelativeDocumentMoniker": "BTL\\Program.cs",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Program.cs",
+              "RelativeToolTip": "BTL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:23:40.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Them.cshtml",
+              "DocumentMoniker": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Views\\Chuxe\\Them.cshtml",
+              "RelativeDocumentMoniker": "BTL\\Views\\Chuxe\\Them.cshtml",
+              "ToolTip": "F:\\Webnc\\BTL\\BT\\BTL\\BTL\\Views\\Chuxe\\Them.cshtml",
+              "RelativeToolTip": "BTL\\Views\\Chuxe\\Them.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:30:03.678Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
